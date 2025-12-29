@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+    <!-- FONT AWESOME (para ícones no footer) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="./style.css">
+    <title>Portfolio — Stanley Koko</title>
+</head>
+<body>
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <span><b>SBK</b></span>
+            </div><!-- logo -->
+
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projectos">Projectos</a></li>
+                </ul>
+            </nav>
+
+            <div class="btn-contacto">
+                <a href="#contactos"><button>Contacto</button></a>
+            </div><!-- btn-contacto -->
+        </div><!-- interface -->
+        <div class="perfil">
+            <img src="puto.jpg" alt="Stanley Koko" width="300" height="300">
+        </div>
+    </header>
+
+    <main>
+        <!-- INTRODUÇÃO -->
+        <section class="intro" id="inicio">
+            <h1 class="intro-titulo">
+                Olá, eu sou o <span>Stanley Koko</span>
+            </h1>
+            <p class="intro-subtexto">
+                Estudante de Informática apaixonado por tecnologia, hardware e desenvolvimento web.  
+                Sempre em busca de aprender mais e transformar ideias em projectos reais.
+            </p>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section class="parte-cima" id="sobre">
+            <div class="interface-2">
+                <div class="texto-topo box-neon sobre-overlay">
+
+                    <h1>SOBRE MIM<span>.</span></h1>
+                    <p>
+                        Chamo-me Stanley Koko, tenho 18 anos e sou estudante de Informática no ITC. No ano passado terminei o curso de Electricidade Industrial, adquirindo conhecimentos práticos sobre sistemas e equipamentos. Atualmente, estou a aprofundar competências em programação, redes e manutenção de computadores. Tenho uma grande curiosidade por novas tecnologias, gosto de aprender continuamente e aplicar o que aprendo em projetos concretos. O meu objetivo é transformar esta paixão pela tecnologia numa carreira significativa, capaz de gerar impacto real.
+                    </p>
+                </div><!-- texto-topo -->
+            </div><!-- interface-2 -->
+        </section><!-- parte-cima -->
+
+        <!-- FORMAÇÃO -->
+        <section class="formacao" id="formacao">
+            <div class="interface-1 overlay-neon">
+                <h2>Formação<span>.</span></h2>
+                <div class="flex">
+                    <div class="formacao-box">
+                        <p>
+                            Formação em Suporte Informático com foco em reparação de hardware, sistemas operativos, HTML/CSS e redes locais. Experiência em atividades práticas como deteção de avarias e desenvolvimento de pequenos projetos.
+                        </p>
+                    </div>
+                </div><!-- flex -->
+            </div><!-- interface-1 -->
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="habilidades" id="habilidades">
+            <div class="container-skills">
+                <!-- CARD HABILIDADES -->
+               <div class="Koko habilidades-texto overlay-neon">
+                    <h3>Habilidades</h3>
+                    <p>
+                        Sou capaz de desenvolver websites utilizando HTML e CSS, configurar redes,
+                        instalar e reparar hardware e software, e resolver problemas técnicos de forma eficiente.
+                    </p>
+                </div>
+
+                <!-- SKILL LIST -->
+                <div class="Koko skill-list">
+                    <h3>Skill List</h3>
+
+                    <div class="skill-item">
+                        <p>Instalaçao electrica <span>70%</span></p>
+                        <div class="skill-bar">
+                            <div class="skill-progress html" style="--final-width: 70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <p>CSS e HTML <span>60%</span></p>
+                        <div class="skill-bar">
+                            <div class="skill-progress css" style="--final-width: 60%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <p>Cisco Packet Tracer <span>70%</span></p>
+                        <div class="skill-bar">
+                            <div class="skill-progress cisco" style="--final-width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div><!-- container-skills -->
+        </section>
+
+        <!-- PROJECTOS -->
+        <section class="projectos" id="projectos">
+            <h2 class="titulo-projectos">Projectos e <span class="roxo">Actividades</span></h2>
+            <div class="container-projectos">
+
+                <div class="projecto-card">
+                    <img src="BI.png" alt="Projecto de BI" class="img-projecto">
+                    <div class="overlay">
+                        <h3>Projecto de BI</h3>
+                        <p>Criação de uma interface digital em HTML e CSS que simula a parte frontal de um Bilhete de Identidade.</p>
+                    </div>
+                </div>
+
+                <div class="projecto-card">
+                    <img src="circuito.jpg" alt="Circuito Retificador" class="img-projecto" width="250" height="250">
+                    <div class="overlay">
+                        <h3>Circuito retificador em ponte</h3>
+                        <p>Teste do circuito com o LED a acender como evidência.</p>
+                    </div>
+                </div>
+
+                <div class="projecto-card">
+                    <img src="cabos.jpg" alt="Cabos de Rede" class="img-projecto" width="250" height="250">
+                    <div class="overlay">
+                        <h3>Criação de cabos de rede RJ-45</h3>
+                        <p>Cabos de rede com as normas T-568A e T-568B e o devido teste dos cabos.</p>
+                    </div>
+                </div>
+            </div><!-- container-projectos -->
+        </section>
+
+        <!-- SEÇÃO NEON -->
+        <section class="secao-neon">
+            <div class="caixa-neon">
+                <h2>Ferramentas</h2>
+                <ul>
+                    <li>Cisco Packet Tracer</li>
+                    <li>Visual Studio Code</li>
+                    <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+                    <li>Windows </li>
+                </ul>
+            </div>
+
+            <div class="caixa-neon">
+                <h2>Objectivos Profissionais</h2>
+                <p>
+                   Especializar-me em suporte informático e redes, atuando com excelência técnica para garantir infraestruturas digitais robustas, funcionais e seguras.
+                </p>
+            </div>
+
+            <div class="caixa-neon">
+                <h2>Competências Pessoais</h2>
+                <ul>
+                    <li>Trabalho em equipe</li>
+                    <li>Comunicação</li>
+                    <li>Responsabilidade</li>
+                    <li>Aprendizagem rápida</li>
+                    <li>Criatividade e curiosidade tecnológica</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contactos">
+        <div class="footer-content">
+            <h3>CONTACTOS</h3>
+            <div class="social-links">
+                <a href="https://wa.me/+258877580325" target="_blank" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/stanleyy_koko07" target="_blank" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="mailto:stanleybomakoko4@gmail.com" target="_blank" title="Gmail">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <p class="copyright">© 2025 Stanley Koko.</p>
+        </div>
+    </footer>
+</body>
+</html>

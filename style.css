@@ -1,0 +1,647 @@
+/* ESTILO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: rgb(13, 12, 12);
+    min-height: 100vh;
+    color: white;
+}
+
+/* HEADER BASE */
+.interface {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(6px);
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 6%;
+    border-bottom: 1px solid rgba(137, 43, 226, 0.25);
+}
+
+
+.flex {
+    display: flex;
+}
+
+.btn-contacto button {
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: blueviolet;
+    color: white;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* ESTILO DO CABECALHO */
+header {
+    padding: 100px 4% 60px;
+    text-align: center;
+}
+
+.logo span {
+    color: blueviolet;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+header a:hover {
+    color: blueviolet;
+    transform: scale(1.05);
+}
+
+.btn-contacto button:hover {
+    box-shadow: 0 0 8px rgba(137, 43, 226, 0.619);
+    background-color: #7e3fd1;
+}
+
+.perfil img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid blueviolet;
+    box-shadow: 0 0 15px blueviolet;
+    margin: 0 auto;
+}
+
+/* INTRODUÇÃO */
+.intro {
+    text-align: center;
+    padding: 40px 20px 60px;
+}
+
+.intro-titulo {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.intro-titulo span {
+    color: blueviolet;
+}
+
+.intro-subtexto {
+    font-size: 18px;
+    color: #ddd;
+    margin-top: 10px;
+    max-width: 700px;
+    line-height: 1.6;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* SOBRE MIM */
+.parte-cima {
+    padding: 40px 4% 60px;
+}
+
+.interface-2 {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.texto-topo h1 {
+    font-size: 28px;
+    color: aliceblue;
+}
+
+.texto-topo h1 span {
+    color: blueviolet;
+    text-shadow: 
+        0 0 5px blueviolet,
+        0 0 10px blueviolet,
+        0 0 20px blueviolet;
+}
+
+.texto-topo p {
+    color: aliceblue;
+    margin: 30px 0;
+    line-height: 1.6;
+}
+
+/* BOX NEON */
+.box-neon {
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid blueviolet;
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(4px);
+    transition: 0.3s ease;
+    box-shadow: 0 0 14px rgba(137, 43, 226, 0.35);
+}
+
+.box-neon:hover {
+    box-shadow:
+        0 0 10px rgba(137, 43, 226, 0.5),
+        0 0 25px rgba(137, 43, 226, 0.3),
+        0 0 45px rgba(137, 43, 226, 0.2);
+    transform: translateY(-4px);
+}
+
+/* FORMAÇÃO */
+.interface-1 {
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 800px;
+    margin: 45px auto;
+    border: 2px solid blueviolet;
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 14px rgba(137, 43, 226, 0.35);
+}
+
+.interface-1 h2 {
+    font-size: 28px;
+    color: aliceblue;
+    margin-bottom: 20px;
+}
+
+.interface-1 h2 span {
+    color: blueviolet;
+}
+
+.interface-1 p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* HABILIDADES */
+.container-skills {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 4%;
+    flex-wrap: wrap;
+}
+
+.Koko {
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 400px;
+    color: aliceblue;
+    border: 2px solid blueviolet;
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(4px);
+    transition: 0.3s ease;
+    box-shadow: 0 0 14px rgba(137, 43, 226, 0.35);
+}
+
+.Koko:hover {
+    box-shadow:
+        0 0 10px rgba(137, 43, 226, 0.5),
+        0 0 25px rgba(137, 43, 226, 0.3),
+        0 0 45px rgba(137, 43, 226, 0.2);
+    transform: translateY(-4px);
+}
+
+.skill-list {
+    max-width: 100%;
+    width: 100%;
+    padding: 30px 40px;
+}
+
+.skill-item {
+    margin-bottom: 25px;
+}
+
+.skill-item p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 12px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid rgba(137, 43, 226, 0.4);
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #8b5cf6, #c084fc);
+    border-radius: 6px;
+    width: 0%;
+    box-shadow: 0 0 6px rgba(137, 43, 226, 0.7);
+    animation: fillBar 1.5s ease forwards ;
+}
+
+.skill-progress.html { animation-delay: 0.2s; }
+.skill-progress.css  { animation-delay: 0.4s; }
+.skill-progress.cisco { animation-delay: 0.6s; }
+
+@keyframes fillBar {
+    from { width: 0%; }
+    to { width: var(--final-width, 100%); }
+}
+
+/* PROJECTOS */
+.projectos {
+    padding: 60px 4%;
+    text-align: center;
+}
+
+.titulo-projectos {
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+.container-projectos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.projecto-card {
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid blueviolet;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 25px rgba(137, 43, 226, 0.5);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.projecto-card:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 0 10px rgba(137, 43, 226, 0.5),
+        0 0 25px rgba(137, 43, 226, 0.3),
+        0 0 45px rgba(137, 43, 226, 0.2);
+}
+
+.img-projecto {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.projecto-card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(13, 12, 12, 0.85);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: 0.4s ease;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.projecto-card:hover .overlay {
+    opacity: 2;
+}
+
+.projecto-card .overlay h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: blueviolet;
+}
+
+.projecto-card .overlay p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.roxo {
+    color: blueviolet;
+    
+}
+
+/* SEÇÃO NEON */
+.secao-neon {
+    padding: 60px 4% 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa-neon {
+    width: 80%;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: #111;
+    border: 2px solid blueviolet;
+    box-shadow: 
+        0 0 15px blueviolet,
+        0 0 15px blueviolet,
+        0 0 15px blueviolet;
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.caixa-neon:hover {
+    transform: translateY(-4px);
+    box-shadow: 
+        0 0 20px blueviolet,
+        0 0 20px blueviolet,
+        0 0 20px blueviolet;
+}
+
+.caixa-neon h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.caixa-neon p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.caixa-neon ul {
+    list-style: disc;
+    margin-top: 10px;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.caixa-neon ul li {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #0a0a0a;
+    padding: 50px 0 30px;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(137, 43, 226, 0.15);
+    color: blueviolet;
+    font-size: 26px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border: 2px solid transparent;
+}
+
+.social-links a:hover {
+    background: rgba(137, 43, 226, 0.3);
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(137, 43, 226, 0.6);
+    border-color: blueviolet;
+    color: white;
+}
+
+.copyright {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .interface {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    header nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header nav ul li {
+        padding: 5px 10px;
+    }
+    .perfil {
+        margin-top: 35%;
+    }
+
+    .container-skills {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Koko {
+        max-width: 100%;
+    }
+
+    .caixa-neon {
+        width: 95%;
+    }
+
+    .btn-contacto button {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+}
+
+/* LINHA NEON FIXA NO HEADER */
+.interface {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+}
+
+/* linha luminosa */
+.interface::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        blueviolet,
+        transparent
+    );
+    box-shadow:
+        0 0 8px blueviolet,
+        0 0 16px blueviolet;
+    animation: neonLinha 3s linear infinite;
+}
+
+@keyframes neonLinha {
+    0% { opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { opacity: 0.4; }
+}
+
+/* SOBRE MIM COM OVERLAY */
+.sobre-overlay {
+    position: relative;
+    overflow: hidden;
+}
+
+/* overlay escuro */
+.sobre-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(137, 43, 226, 0.25),
+        rgba(0, 0, 0, 0.9)
+    );
+    z-index: 1;
+}
+
+/* brilho animado */
+.sobre-overlay::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(137, 43, 226, 0.15),
+        transparent
+    );
+    animation: brilhoSobre 10s linear infinite;
+    z-index: 2;
+}
+
+/* manter texto acima do overlay */
+.sobre-overlay h1,
+.sobre-overlay p {
+    position: relative;
+    z-index: 3;
+}
+
+/* animação suave */
+@keyframes brilhoSobre {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* OVERLAY NEON REUTILIZÁVEL */
+.overlay-neon {
+    position: relative;
+    overflow: hidden;
+}
+
+.overlay-neon::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(137, 43, 226, 0.25),
+        rgba(0, 0, 0, 0.9)
+    );
+    z-index: 1;
+}
+
+.overlay-neon::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(137, 43, 226, 0.15),
+        transparent
+    );
+    animation: brilhoOverlay 10s linear infinite;
+    z-index: 2;
+}
+
+.overlay-neon h1,
+.overlay-neon h2,
+.overlay-neon h3,
+.overlay-neon p,
+.overlay-neon ul {
+    position: relative;
+    z-index: 3;
+}
+
+@keyframes brilhoOverlay {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
